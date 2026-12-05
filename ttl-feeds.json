@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T07:58:08.957127+00:00",
+  "updatedAt": "2026-12-05T17:16:25.142121+00:00",
   "sources": {
     "corporate": {
       "label": "台酒官網",
       "url": "https://www.ttl.com.tw/index.aspx",
-      "checkedAt": "2026-12-05T07:58:08.957127+00:00",
-      "updatedAt": "2026-12-05T07:58:08.957127+00:00",
+      "checkedAt": "2026-12-05T17:16:25.142121+00:00",
+      "updatedAt": "2026-12-05T17:16:25.142121+00:00",
       "status": "ok",
       "items": [
         {
@@ -73,8 +73,8 @@
     "shop": {
       "label": "台酒購物網",
       "url": "https://eshop.ttl.com.tw/news",
-      "checkedAt": "2026-12-05T07:58:08.957127+00:00",
-      "updatedAt": "2026-12-05T07:58:08.957127+00:00",
+      "checkedAt": "2026-12-05T17:16:25.142121+00:00",
+      "updatedAt": "2026-12-05T17:16:25.142121+00:00",
       "status": "ok",
       "items": [
         {
@@ -132,8 +132,8 @@
     "deals": {
       "label": "即期惜福",
       "url": "https://eshop.ttl.com.tw/即期惜福",
-      "checkedAt": "2026-12-05T07:58:08.957127+00:00",
-      "updatedAt": "2026-12-05T07:58:08.957127+00:00",
+      "checkedAt": "2026-12-05T17:16:25.142121+00:00",
+      "updatedAt": "2026-12-05T17:16:25.142121+00:00",
       "status": "ok",
       "items": [
         {
@@ -183,10 +183,15 @@
     "p9news": {
       "label": "P9 酒類新聞",
       "url": "https://www.p9.com.tw/News/NewsList.aspx",
-      "checkedAt": "2026-12-05T07:58:08.957127+00:00",
-      "updatedAt": "2026-12-05T07:58:08.957127+00:00",
+      "checkedAt": "2026-12-05T17:16:25.142121+00:00",
+      "updatedAt": "2026-12-05T17:16:25.142121+00:00",
       "status": "ok",
       "items": [
+        {
+          "title": "金門酒廠傲視全球 登上IWSC中式白酒最高榮耀殿堂",
+          "url": "https://www.p9.com.tw/News/%E9%87%91%E9%96%80%E9%85%92%E5%BB%A0%E5%82%B2%E8%A6%96%E5%85%A8%E7%90%83-%E7%99%BB%E4%B8%8AIWSC%E4%B8%AD%E5%BC%8F%E7%99%BD%E9%85%92%E6%9C%80%E9%AB%98%E6%A6%AE%E8%80%80%E6%AE%BF%E5%A0%82-%E4%B8%AD%E5%BC%8F%E7%83%88%E9%85%92-News16918.aspx",
+          "date": "2026-12-05"
+        },
         {
           "title": "高登麥克菲爾發表Strathisla 58 年單一麥芽威士忌",
           "url": "https://www.p9.com.tw/News/%E9%AB%98%E7%99%BB%E9%BA%A5%E5%85%8B%E8%8F%B2%E7%88%BE%E7%99%BC%E8%A1%A8Strathisla-58-%E5%B9%B4%E5%96%AE%E4%B8%80%E9%BA%A5%E8%8A%BD%E5%A8%81%E5%A3%AB%E5%BF%8C-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16917.aspx",
@@ -281,29 +286,24 @@
           "title": "時尚選物龍頭UNITED ARROWS聯名推出純米吟釀",
           "url": "https://www.p9.com.tw/News/%E6%99%82%E5%B0%9A%E9%81%B8%E7%89%A9%E9%BE%8D%E9%A0%ADUNITED-ARROWS%E8%81%AF%E5%90%8D%E6%8E%A8%E5%87%BA%E7%B4%94%E7%B1%B3%E5%90%9F%E9%87%80-%E6%B8%85%E9%85%92%EF%BC%8E%E7%87%92%E9%85%8E-News16899.aspx",
           "date": "2026-11-27"
-        },
-        {
-          "title": "惠比壽首度採薰衣草釀造 CREATIVE BREW星月夜啤酒上市",
-          "url": "https://www.p9.com.tw/News/%E6%83%A0%E6%AF%94%E5%A3%BD%E9%A6%96%E5%BA%A6%E6%8E%A1%E8%96%B0%E8%A1%A3%E8%8D%89%E9%87%80%E9%80%A0-CREATIVE-BREW%E6%98%9F%E6%9C%88%E5%A4%9C%E5%95%A4%E9%85%92%E4%B8%8A%E5%B8%82-%E5%95%A4%E9%85%92%EF%BC%8E%E4%BD%8E%E9%85%92%E7%B2%BE%E9%A3%B2%E6%96%99-News16898.aspx",
-          "date": "2026-11-27"
         }
       ]
     },
     "p9topics": {
       "label": "P9 熱門話題",
       "url": "https://www.p9.com.tw/Index.aspx",
-      "checkedAt": "2026-12-05T07:58:08.957127+00:00",
-      "updatedAt": "2026-12-05T07:58:08.957127+00:00",
+      "checkedAt": "2026-12-05T17:16:25.142121+00:00",
+      "updatedAt": "2026-12-05T17:16:25.142121+00:00",
       "status": "ok",
       "items": [
         {
-          "title": "TTL穀蘊威士忌 115國慶紀念",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15266",
+          "title": "戰酒黑金龍「消暑的凍飲之旅」",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15271",
           "date": ""
         },
         {
-          "title": "一芯入酒 風味起舞 粱芯-舞",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15269",
+          "title": "—— M12 - 奢華雪莉甜點 ——",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15267",
           "date": ""
         },
         {
@@ -317,18 +317,8 @@
           "date": ""
         },
         {
-          "title": "創世者桶陳金高 No.3 品酒會",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15272",
-          "date": ""
-        },
-        {
           "title": "粱芯金門高粱酒（禪）品飲心得",
           "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15274",
-          "date": ""
-        },
-        {
-          "title": "戰酒黑金龍「消暑的凍飲之旅」",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15271",
           "date": ""
         },
         {
@@ -337,13 +327,23 @@
           "date": ""
         },
         {
+          "title": "一芯入酒 風味起舞 粱芯-舞",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15269",
+          "date": ""
+        },
+        {
+          "title": "創世者桶陳金高 No.3 品酒會",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15272",
+          "date": ""
+        },
+        {
           "title": "【粱芯 · 舞】品飲心得分享",
           "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15268",
           "date": ""
         },
         {
-          "title": "—— M12 - 奢華雪莉甜點 ——",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15267",
+          "title": "TTL穀蘊威士忌 115國慶紀念",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15266",
           "date": ""
         }
       ]
