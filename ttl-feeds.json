@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T08:28:13.817644+00:00",
+  "updatedAt": "2026-12-08T02:14:12.848249+00:00",
   "sources": {
     "corporate": {
       "label": "台酒官網",
       "url": "https://www.ttl.com.tw/index.aspx",
-      "checkedAt": "2026-12-07T08:28:13.817644+00:00",
-      "updatedAt": "2026-12-07T08:28:13.817644+00:00",
+      "checkedAt": "2026-12-08T02:14:12.848249+00:00",
+      "updatedAt": "2026-12-08T02:14:12.848249+00:00",
       "status": "ok",
       "items": [
         {
@@ -73,8 +73,8 @@
     "shop": {
       "label": "台酒購物網",
       "url": "https://eshop.ttl.com.tw/news",
-      "checkedAt": "2026-12-07T08:28:13.817644+00:00",
-      "updatedAt": "2026-12-07T08:28:13.817644+00:00",
+      "checkedAt": "2026-12-08T02:14:12.848249+00:00",
+      "updatedAt": "2026-12-08T02:14:12.848249+00:00",
       "status": "ok",
       "items": [
         {
@@ -132,8 +132,8 @@
     "deals": {
       "label": "即期惜福",
       "url": "https://eshop.ttl.com.tw/即期惜福",
-      "checkedAt": "2026-12-07T08:28:13.817644+00:00",
-      "updatedAt": "2026-12-07T08:28:13.817644+00:00",
+      "checkedAt": "2026-12-08T02:14:12.848249+00:00",
+      "updatedAt": "2026-12-08T02:14:12.848249+00:00",
       "status": "ok",
       "items": [
         {
@@ -172,13 +172,6 @@
           "expiry": "2027-02-05"
         },
         {
-          "title": "【即期6折】VINATA酒粕維他命亮白面膜(單片) 有效期至:116/11/14",
-          "url": "https://eshop.ttl.com.tw/%E5%8D%B3%E6%9C%9Fvinata%E9%85%92%E7%B2%95%E7%B6%AD%E4%BB%96%E5%91%BD%E4%BA%AE%E7%99%BD%E9%9D%A2%E8%86%9C%E5%96%AE%E7%89%87",
-          "price": "NT$30",
-          "originalPrice": "",
-          "expiry": ""
-        },
-        {
           "title": "【即期】台酒伯爵紅茶口味奶酥餅乾禮盒(200g/盒，附提袋)_有效期限至2027/01/06",
           "url": "https://eshop.ttl.com.tw/%E5%8D%B3%E6%9C%9F%E5%8F%B0%E9%85%92%E4%BC%AF%E7%88%B5%E7%B4%85%E8%8C%B6%E5%8F%A3%E5%91%B3%E5%A5%B6%E9%85%A5%E9%A4%85%E4%B9%BE%E7%A6%AE%E7%9B%92200g%E7%9B%92%E9%99%84%E6%8F%90%E8%A2%8B_%E6%9C%89%E6%95%88%E6%9C%9F%E9%99%90%E8%87%B320270106",
           "price": "NT$237",
@@ -190,10 +183,25 @@
     "p9news": {
       "label": "P9 酒類新聞",
       "url": "https://www.p9.com.tw/News/NewsList.aspx",
-      "checkedAt": "2026-12-07T08:28:13.817644+00:00",
-      "updatedAt": "2026-12-07T08:28:13.817644+00:00",
+      "checkedAt": "2026-12-08T02:14:12.848249+00:00",
+      "updatedAt": "2026-12-08T02:14:12.848249+00:00",
       "status": "ok",
       "items": [
+        {
+          "title": "天頂威士忌聯手郵輪品牌發表限定新作",
+          "url": "https://www.p9.com.tw/News/%E5%A4%A9%E9%A0%82%E5%A8%81%E5%A3%AB%E5%BF%8C%E8%81%AF%E6%89%8B%E9%83%B5%E8%BC%AA%E5%93%81%E7%89%8C%E7%99%BC%E8%A1%A8%E9%99%90%E5%AE%9A%E6%96%B0%E4%BD%9C-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16925.aspx",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "「城市好酒City9」重磅推6款羊年春節禮盒",
+          "url": "https://www.p9.com.tw/News/%E3%80%8C%E5%9F%8E%E5%B8%82%E5%A5%BD%E9%85%92City9%E3%80%8D%E9%87%8D%E7%A3%85%E6%8E%A86%E6%AC%BE%E7%BE%8A%E5%B9%B4%E6%98%A5%E7%AF%80%E7%A6%AE%E7%9B%92--News16924.aspx",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "慶賀首里城正殿修復完工 Orion啤酒發表紀念啤酒",
+          "url": "https://www.p9.com.tw/News/%E6%85%B6%E8%B3%80%E9%A6%96%E9%87%8C%E5%9F%8E%E6%AD%A3%E6%AE%BF%E4%BF%AE%E5%BE%A9%E5%AE%8C%E5%B7%A5-Orion%E5%95%A4%E9%85%92%E7%99%BC%E8%A1%A8%E7%B4%80%E5%BF%B5%E5%95%A4%E9%85%92-%E5%95%A4%E9%85%92%EF%BC%8E%E4%BD%8E%E9%85%92%E7%B2%BE%E9%A3%B2%E6%96%99-News16923.aspx",
+          "date": "2026-12-08"
+        },
         {
           "title": "創世者干邑桶陳金門高粱酒全新上市",
           "url": "https://www.p9.com.tw/News/%E5%89%B5%E4%B8%96%E8%80%85%E5%B9%B2%E9%82%91%E6%A1%B6%E9%99%B3%E9%87%91%E9%96%80%E9%AB%98%E7%B2%B1%E9%85%92%E5%85%A8%E6%96%B0%E4%B8%8A%E5%B8%82-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16922.aspx",
@@ -278,54 +286,24 @@
           "title": "「夢巴黎 西洋梨風味氣泡酒」數量限定發售",
           "url": "https://www.p9.com.tw/News/%E3%80%8C%E5%A4%A2%E5%B7%B4%E9%BB%8E-%E8%A5%BF%E6%B4%8B%E6%A2%A8%E9%A2%A8%E5%91%B3%E6%B0%A3%E6%B3%A1%E9%85%92%E3%80%8D%E6%95%B8%E9%87%8F%E9%99%90%E5%AE%9A%E7%99%BC%E5%94%AE-%E5%95%A4%E9%85%92%EF%BC%8E%E4%BD%8E%E9%85%92%E7%B2%BE%E9%A3%B2%E6%96%99-News16906.aspx",
           "date": "2026-12-01"
-        },
-        {
-          "title": "最高熟成年份逸品 布朗拉推出1972 54年威士忌",
-          "url": "https://www.p9.com.tw/News/%E6%9C%80%E9%AB%98%E7%86%9F%E6%88%90%E5%B9%B4%E4%BB%BD%E9%80%B8%E5%93%81-%E5%B8%83%E6%9C%97%E6%8B%89%E6%8E%A8%E5%87%BA1972-54%E5%B9%B4%E5%A8%81%E5%A3%AB%E5%BF%8C-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16905.aspx",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "濃郁甜點系雙重奏 帝亞吉歐發佈兩款新調酒",
-          "url": "https://www.p9.com.tw/News/%E6%BF%83%E9%83%81%E7%94%9C%E9%BB%9E%E7%B3%BB%E9%9B%99%E9%87%8D%E5%A5%8F-%E5%B8%9D%E4%BA%9E%E5%90%89%E6%AD%90%E7%99%BC%E4%BD%88%E5%85%A9%E6%AC%BE%E6%96%B0%E8%AA%BF%E9%85%92-%E5%88%A9%E5%8F%A3%E9%85%92-News16904.aspx",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "SanktGallen 發表「賀正啤酒 柚子羊年生肖酒標」",
-          "url": "https://www.p9.com.tw/News/SanktGallen-%E7%99%BC%E8%A1%A8%E3%80%8C%E8%B3%80%E6%AD%A3%E5%95%A4%E9%85%92-%E6%9F%9A%E5%AD%90%E7%BE%8A%E5%B9%B4%E7%94%9F%E8%82%96%E9%85%92%E6%A8%99%E3%80%8D-%E5%95%A4%E9%85%92%EF%BC%8E%E4%BD%8E%E9%85%92%E7%B2%BE%E9%A3%B2%E6%96%99-News16903.aspx",
-          "date": "2026-11-30"
         }
       ]
     },
     "p9topics": {
       "label": "P9 熱門話題",
       "url": "https://www.p9.com.tw/Index.aspx",
-      "checkedAt": "2026-12-07T08:28:13.817644+00:00",
-      "updatedAt": "2026-12-07T08:28:13.817644+00:00",
+      "checkedAt": "2026-12-08T02:14:12.848249+00:00",
+      "updatedAt": "2026-12-08T02:14:12.848249+00:00",
       "status": "ok",
       "items": [
-        {
-          "title": "COEDO 伽羅 Kyara IPA",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15270",
-          "date": ""
-        },
         {
           "title": "國慶紀念酒玉山大曲十年窖藏",
           "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15265",
           "date": ""
         },
         {
-          "title": "一芯入酒 風味起舞 粱芯-舞",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15269",
-          "date": ""
-        },
-        {
-          "title": "粱芯金門高粱酒（禪）品飲心得",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15274",
-          "date": ""
-        },
-        {
-          "title": "品飲分享：董酒(白董), 貴州遵義",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15273",
+          "title": "—— M12 - 奢華雪莉甜點 ——",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15267",
           "date": ""
         },
         {
@@ -334,13 +312,8 @@
           "date": ""
         },
         {
-          "title": "創世者桶陳金高 No.3 品酒會",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15272",
-          "date": ""
-        },
-        {
-          "title": "戰酒黑金龍「消暑的凍飲之旅」",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15271",
+          "title": "一芯入酒 風味起舞 粱芯-舞",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15269",
           "date": ""
         },
         {
@@ -349,8 +322,28 @@
           "date": ""
         },
         {
-          "title": "—— M12 - 奢華雪莉甜點 ——",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15267",
+          "title": "戰酒黑金龍「消暑的凍飲之旅」",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15271",
+          "date": ""
+        },
+        {
+          "title": "品飲分享：董酒(白董), 貴州遵義",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15273",
+          "date": ""
+        },
+        {
+          "title": "COEDO 伽羅 Kyara IPA",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15270",
+          "date": ""
+        },
+        {
+          "title": "創世者桶陳金高 No.3 品酒會",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15272",
+          "date": ""
+        },
+        {
+          "title": "粱芯金門高粱酒（禪）品飲心得",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15274",
           "date": ""
         }
       ]
