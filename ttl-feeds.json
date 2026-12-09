@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T01:55:01.295449+00:00",
+  "updatedAt": "2026-12-09T17:59:22.831645+00:00",
   "sources": {
     "corporate": {
       "label": "台酒官網",
       "url": "https://www.ttl.com.tw/index.aspx",
-      "checkedAt": "2026-12-09T01:55:01.295449+00:00",
-      "updatedAt": "2026-12-09T01:55:01.295449+00:00",
+      "checkedAt": "2026-12-09T17:59:22.831645+00:00",
+      "updatedAt": "2026-12-09T17:59:22.831645+00:00",
       "status": "ok",
       "items": [
         {
@@ -73,8 +73,8 @@
     "shop": {
       "label": "台酒購物網",
       "url": "https://eshop.ttl.com.tw/news",
-      "checkedAt": "2026-12-09T01:55:01.295449+00:00",
-      "updatedAt": "2026-12-09T01:55:01.295449+00:00",
+      "checkedAt": "2026-12-09T17:59:22.831645+00:00",
+      "updatedAt": "2026-12-09T17:59:22.831645+00:00",
       "status": "ok",
       "items": [
         {
@@ -132,8 +132,8 @@
     "deals": {
       "label": "即期惜福",
       "url": "https://eshop.ttl.com.tw/即期惜福",
-      "checkedAt": "2026-12-09T01:55:01.295449+00:00",
-      "updatedAt": "2026-12-09T01:55:01.295449+00:00",
+      "checkedAt": "2026-12-09T17:59:22.831645+00:00",
+      "updatedAt": "2026-12-09T17:59:22.831645+00:00",
       "status": "ok",
       "items": [
         {
@@ -183,10 +183,25 @@
     "p9news": {
       "label": "P9 酒類新聞",
       "url": "https://www.p9.com.tw/News/NewsList.aspx",
-      "checkedAt": "2026-12-09T01:55:01.295449+00:00",
-      "updatedAt": "2026-12-09T01:55:01.295449+00:00",
+      "checkedAt": "2026-12-09T17:59:22.831645+00:00",
+      "updatedAt": "2026-12-09T17:59:22.831645+00:00",
       "status": "ok",
       "items": [
+        {
+          "title": "皇家禮炮馬球系列八代首度齊聚 打造六套珍稀藝術典藏",
+          "url": "https://www.p9.com.tw/News/%E7%9A%87%E5%AE%B6%E7%A6%AE%E7%82%AE%E9%A6%AC%E7%90%83%E7%B3%BB%E5%88%97%E5%85%AB%E4%BB%A3%E9%A6%96%E5%BA%A6%E9%BD%8A%E8%81%9A-%E6%89%93%E9%80%A0%E5%85%AD%E5%A5%97%E7%8F%8D%E7%A8%80%E8%97%9D%E8%A1%93%E5%85%B8%E8%97%8F-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16928.aspx",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "路易十三干邑獻呈「DEAL OF THE CENTURY世紀之約」",
+          "url": "https://www.p9.com.tw/News/%E8%B7%AF%E6%98%93%E5%8D%81%E4%B8%89%E5%B9%B2%E9%82%91%E7%8D%BB%E5%91%88%E3%80%8CDEAL-OF-THE-CENTURY%E4%B8%96%E7%B4%80%E4%B9%8B%E7%B4%84%E3%80%8D-%E7%99%BD%E8%98%AD%E5%9C%B0-News16927.aspx",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "「隨時間熟成的禮物」搶攻年末儀式感商機",
+          "url": "https://www.p9.com.tw/News/%E3%80%8C%E9%9A%A8%E6%99%82%E9%96%93%E7%86%9F%E6%88%90%E7%9A%84%E7%A6%AE%E7%89%A9%E3%80%8D%E6%90%B6%E6%94%BB%E5%B9%B4%E6%9C%AB%E5%84%80%E5%BC%8F%E6%84%9F%E5%95%86%E6%A9%9F-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16926.aspx",
+          "date": "2026-12-09"
+        },
         {
           "title": "天頂威士忌聯手郵輪品牌發表限定新作",
           "url": "https://www.p9.com.tw/News/%E5%A4%A9%E9%A0%82%E5%A8%81%E5%A3%AB%E5%BF%8C%E8%81%AF%E6%89%8B%E9%83%B5%E8%BC%AA%E5%93%81%E7%89%8C%E7%99%BC%E8%A1%A8%E9%99%90%E5%AE%9A%E6%96%B0%E4%BD%9C-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16925.aspx",
@@ -271,34 +286,34 @@
           "title": "島波貓咪 紅肉哈密瓜冰淇淋利口酒可愛登場",
           "url": "https://www.p9.com.tw/News/%E5%B3%B6%E6%B3%A2%E8%B2%93%E5%92%AA-%E7%B4%85%E8%82%89%E5%93%88%E5%AF%86%E7%93%9C%E5%86%B0%E6%B7%87%E6%B7%8B%E5%88%A9%E5%8F%A3%E9%85%92%E5%8F%AF%E6%84%9B%E7%99%BB%E5%A0%B4-%E5%88%A9%E5%8F%A3%E9%85%92-News16909.aspx",
           "date": "2026-12-02"
-        },
-        {
-          "title": "久住蒸溜所發表「久住 sora no.2單一麥芽威士忌」",
-          "url": "https://www.p9.com.tw/News/%E4%B9%85%E4%BD%8F%E8%92%B8%E6%BA%9C%E6%89%80%E7%99%BC%E8%A1%A8%E3%80%8C%E4%B9%85%E4%BD%8F-sora-no%EF%BC%8E2%E5%96%AE%E4%B8%80%E9%BA%A5%E8%8A%BD%E5%A8%81%E5%A3%AB%E5%BF%8C%E3%80%8D-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16908.aspx",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "長濱最新力作 AMAHAGAN Whisky 罐裝Highball",
-          "url": "https://www.p9.com.tw/News/%E9%95%B7%E6%BF%B1%E6%9C%80%E6%96%B0%E5%8A%9B%E4%BD%9C-AMAHAGAN-Whisky-%E7%BD%90%E8%A3%9DHighball-%E5%95%A4%E9%85%92%EF%BC%8E%E4%BD%8E%E9%85%92%E7%B2%BE%E9%A3%B2%E6%96%99-News16907.aspx",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "「夢巴黎 西洋梨風味氣泡酒」數量限定發售",
-          "url": "https://www.p9.com.tw/News/%E3%80%8C%E5%A4%A2%E5%B7%B4%E9%BB%8E-%E8%A5%BF%E6%B4%8B%E6%A2%A8%E9%A2%A8%E5%91%B3%E6%B0%A3%E6%B3%A1%E9%85%92%E3%80%8D%E6%95%B8%E9%87%8F%E9%99%90%E5%AE%9A%E7%99%BC%E5%94%AE-%E5%95%A4%E9%85%92%EF%BC%8E%E4%BD%8E%E9%85%92%E7%B2%BE%E9%A3%B2%E6%96%99-News16906.aspx",
-          "date": "2026-12-01"
         }
       ]
     },
     "p9topics": {
       "label": "P9 熱門話題",
       "url": "https://www.p9.com.tw/Index.aspx",
-      "checkedAt": "2026-12-09T01:55:01.295449+00:00",
-      "updatedAt": "2026-12-09T01:55:01.295449+00:00",
+      "checkedAt": "2026-12-09T17:59:22.831645+00:00",
+      "updatedAt": "2026-12-09T17:59:22.831645+00:00",
       "status": "ok",
       "items": [
         {
           "title": "創世者桶陳金高 No.3 品酒會",
           "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15272",
+          "date": ""
+        },
+        {
+          "title": "【粱芯 · 舞】品飲心得分享",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15268",
+          "date": ""
+        },
+        {
+          "title": "粱芯金門高粱酒（禪）品飲心得",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15274",
+          "date": ""
+        },
+        {
+          "title": "品飲分享：董酒(白董), 貴州遵義",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15273",
           "date": ""
         },
         {
@@ -312,23 +327,8 @@
           "date": ""
         },
         {
-          "title": "粱芯金門高粱酒（禪）品飲心得",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15274",
-          "date": ""
-        },
-        {
-          "title": "TTL穀蘊威士忌 115國慶紀念",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15266",
-          "date": ""
-        },
-        {
           "title": "戰酒黑金龍「消暑的凍飲之旅」",
           "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15271",
-          "date": ""
-        },
-        {
-          "title": "品飲分享：董酒(白董), 貴州遵義",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15273",
           "date": ""
         },
         {
@@ -342,8 +342,8 @@
           "date": ""
         },
         {
-          "title": "【粱芯 · 舞】品飲心得分享",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15268",
+          "title": "TTL穀蘊威士忌 115國慶紀念",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15266",
           "date": ""
         }
       ]
