@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-10T08:53:25.599728+00:00",
+  "updatedAt": "2026-12-11T05:57:07.300401+00:00",
   "sources": {
     "corporate": {
       "label": "台酒官網",
       "url": "https://www.ttl.com.tw/index.aspx",
-      "checkedAt": "2026-12-10T08:53:25.599728+00:00",
-      "updatedAt": "2026-12-10T08:53:25.599728+00:00",
+      "checkedAt": "2026-12-11T05:57:07.300401+00:00",
+      "updatedAt": "2026-12-11T05:57:07.300401+00:00",
       "status": "ok",
       "items": [
         {
@@ -73,8 +73,8 @@
     "shop": {
       "label": "台酒購物網",
       "url": "https://eshop.ttl.com.tw/news",
-      "checkedAt": "2026-12-10T08:53:25.599728+00:00",
-      "updatedAt": "2026-12-10T08:53:25.599728+00:00",
+      "checkedAt": "2026-12-11T05:57:07.300401+00:00",
+      "updatedAt": "2026-12-11T05:57:07.300401+00:00",
       "status": "ok",
       "items": [
         {
@@ -132,23 +132,16 @@
     "deals": {
       "label": "即期惜福",
       "url": "https://eshop.ttl.com.tw/即期惜福",
-      "checkedAt": "2026-12-10T08:53:25.599728+00:00",
-      "updatedAt": "2026-12-10T08:53:25.599728+00:00",
+      "checkedAt": "2026-12-11T05:57:07.300401+00:00",
+      "updatedAt": "2026-12-11T05:57:07.300401+00:00",
       "status": "ok",
       "items": [
         {
-          "title": "【冷凍】台糖Ｘ台酒安心豚高粱酒香腸 600g/包(賞味期限2026.12.26)",
+          "title": "【即期惜福】【冷凍】台糖Ｘ台酒安心豚高粱酒香腸 600g/包(賞味期限2026.12.26)",
           "url": "https://eshop.ttl.com.tw/%E5%8F%B0%E7%B3%96%E5%AE%89%E5%BF%83%E8%B1%9A%E9%AB%98%E7%B2%B1%E9%85%92%E9%A6%99%E8%85%B8",
           "price": "NT$347",
           "originalPrice": "NT$450",
           "expiry": "2026-12-26"
-        },
-        {
-          "title": "【微醺肉香X雙重饗宴】【冷凍】台酒酒香高粱香腸 600g*2包 (賞味期限2027/01/03)",
-          "url": "https://eshop.ttl.com.tw/%E5%8F%B0%E9%85%92%E9%85%92%E9%A6%99%E9%AB%98%E7%B2%B1%E9%A6%99%E8%85%B8%E7%A6%AE%E7%9B%92",
-          "price": "NT$488",
-          "originalPrice": "NT$660",
-          "expiry": "2027-01-03"
         },
         {
           "title": "【年末出清】金牌FREE無酒精啤酒風味飲料-烈日芒果冰茶(6罐組*4)(賞味期限至2027/02/06)",
@@ -177,16 +170,42 @@
           "price": "NT$225",
           "originalPrice": "NT$360",
           "expiry": "2027-01-16"
+        },
+        {
+          "title": "【即期惜福】【冷凍】台酒麻油雞雙享香腸 270g/盒 (賞味期限2027/1/15)",
+          "url": "https://eshop.ttl.com.tw/%E5%8F%B0%E9%85%92%E9%BA%BB%E6%B2%B9%E9%9B%9E%E9%9B%99%E4%BA%AB%E9%A6%99%E8%85%B8%E5%8D%B3%E6%9C%9F",
+          "price": "NT$143",
+          "originalPrice": "NT$250",
+          "expiry": "2027-01-15"
+        },
+        {
+          "title": "【即期惜福】【冷凍】台酒酒香高粱香腸 600g*2包 (賞味期限2027/1/3)",
+          "url": "https://eshop.ttl.com.tw/%E5%8F%B0%E9%85%92%E9%85%92%E9%A6%99%E9%AB%98%E7%B2%B1%E9%A6%99%E8%85%B8%E7%A6%AE%E7%9B%92%E5%8D%B3%E6%9C%9F",
+          "price": "NT$504",
+          "originalPrice": "NT$660",
+          "expiry": "2027-01-03"
+        },
+        {
+          "title": "【即期惜福】【冷凍】台酒酒香綜合香腸 600g*2包 (高粱/紹興各1包)(賞味期限2027/01/03)",
+          "url": "https://eshop.ttl.com.tw/%E5%8F%B0%E9%85%92%E9%85%92%E9%A6%99%E7%B6%9C%E5%90%88%E9%A6%99%E8%85%B8%E5%8D%B3%E6%9C%9F",
+          "price": "NT$493",
+          "originalPrice": "NT$660",
+          "expiry": "2027-01-03"
         }
       ]
     },
     "p9news": {
       "label": "P9 酒類新聞",
       "url": "https://www.p9.com.tw/News/NewsList.aspx",
-      "checkedAt": "2026-12-10T08:53:25.599728+00:00",
-      "updatedAt": "2026-12-10T08:53:25.599728+00:00",
+      "checkedAt": "2026-12-11T05:57:07.300401+00:00",
+      "updatedAt": "2026-12-11T05:57:07.300401+00:00",
       "status": "ok",
       "items": [
+        {
+          "title": "麥卡倫重磅推出全新系列 Macallan Chromatic Collection",
+          "url": "https://www.p9.com.tw/News/%E9%BA%A5%E5%8D%A1%E5%80%AB%E9%87%8D%E7%A3%85%E6%8E%A8%E5%87%BA%E5%85%A8%E6%96%B0%E7%B3%BB%E5%88%97-Macallan-Chromatic-Collection-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16934.aspx",
+          "date": "2026-12-11"
+        },
         {
           "title": "三得利發表「Whisky gate」調和威士忌 奢華揉合跨國原酒",
           "url": "https://www.p9.com.tw/News/%E4%B8%89%E5%BE%97%E5%88%A9%E7%99%BC%E8%A1%A8%E3%80%8CWhisky-gate%E3%80%8D%E8%AA%BF%E5%92%8C%E5%A8%81%E5%A3%AB%E5%BF%8C-%E5%A5%A2%E8%8F%AF%E6%8F%89%E5%90%88%E8%B7%A8%E5%9C%8B%E5%8E%9F%E9%85%92-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16931.aspx",
@@ -208,8 +227,8 @@
           "date": "2026-12-09"
         },
         {
-          "title": "路易十三干邑獻呈「DEAL OF THE CENTURY世紀之約」",
-          "url": "https://www.p9.com.tw/News/%E8%B7%AF%E6%98%93%E5%8D%81%E4%B8%89%E5%B9%B2%E9%82%91%E7%8D%BB%E5%91%88%E3%80%8CDEAL-OF-THE-CENTURY%E4%B8%96%E7%B4%80%E4%B9%8B%E7%B4%84%E3%80%8D-%E7%99%BD%E8%98%AD%E5%9C%B0-News16927.aspx",
+          "title": "路易十三干邑獻呈「DEAL OF THE CENTURY世紀之約」.",
+          "url": "https://www.p9.com.tw/News/%E8%B7%AF%E6%98%93%E5%8D%81%E4%B8%89%E5%B9%B2%E9%82%91%E7%8D%BB%E5%91%88%E3%80%8CDEAL-OF-THE-CENTURY%E4%B8%96%E7%B4%80%E4%B9%8B%E7%B4%84%E3%80%8D%EF%BC%8E-%E7%99%BD%E8%98%AD%E5%9C%B0-News16927.aspx",
           "date": "2026-12-09"
         },
         {
@@ -281,24 +300,24 @@
           "title": "THE LADDIE罐裝HIGHBALL 2.0限量開搶",
           "url": "https://www.p9.com.tw/News/THE-LADDIE%E7%BD%90%E8%A3%9DHIGHBALL-2%EF%BC%8E0%E9%99%90%E9%87%8F%E9%96%8B%E6%90%B6-%E5%95%A4%E9%85%92%EF%BC%8E%E4%BD%8E%E9%85%92%E7%B2%BE%E9%A3%B2%E6%96%99-News16913.aspx",
           "date": "2026-12-03"
-        },
-        {
-          "title": "KIRIN「一起淨港Bar!」拓展海洋永續新航程",
-          "url": "https://www.p9.com.tw/News/KIRIN%E3%80%8C%E4%B8%80%E8%B5%B7%E6%B7%A8%E6%B8%AFBar%EF%BC%81%E3%80%8D%E6%8B%93%E5%B1%95%E6%B5%B7%E6%B4%8B%E6%B0%B8%E7%BA%8C%E6%96%B0%E8%88%AA%E7%A8%8B-%E5%95%A4%E9%85%92%EF%BC%8E%E4%BD%8E%E9%85%92%E7%B2%BE%E9%A3%B2%E6%96%99-News16912.aspx",
-          "date": "2026-12-03"
         }
       ]
     },
     "p9topics": {
       "label": "P9 熱門話題",
       "url": "https://www.p9.com.tw/Index.aspx",
-      "checkedAt": "2026-12-10T08:53:25.599728+00:00",
-      "updatedAt": "2026-12-10T08:53:25.599728+00:00",
+      "checkedAt": "2026-12-11T05:57:07.300401+00:00",
+      "updatedAt": "2026-12-11T05:57:07.300401+00:00",
       "status": "ok",
       "items": [
         {
-          "title": "一芯入酒 風味起舞 粱芯-舞",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15269",
+          "title": "TTL穀蘊威士忌 115國慶紀念",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15266",
+          "date": ""
+        },
+        {
+          "title": "COEDO 伽羅 Kyara IPA",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15270",
           "date": ""
         },
         {
@@ -307,28 +326,8 @@
           "date": ""
         },
         {
-          "title": "【粱芯 · 舞】品飲心得分享",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15268",
-          "date": ""
-        },
-        {
-          "title": "TTL穀蘊威士忌 115國慶紀念",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15266",
-          "date": ""
-        },
-        {
-          "title": "創世者桶陳金高 No.3 品酒會",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15272",
-          "date": ""
-        },
-        {
           "title": "戰酒黑金龍「消暑的凍飲之旅」",
           "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15271",
-          "date": ""
-        },
-        {
-          "title": "粱芯金門高粱酒（禪）品飲心得",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15274",
           "date": ""
         },
         {
@@ -337,13 +336,28 @@
           "date": ""
         },
         {
+          "title": "粱芯金門高粱酒（禪）品飲心得",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15274",
+          "date": ""
+        },
+        {
+          "title": "【粱芯 · 舞】品飲心得分享",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15268",
+          "date": ""
+        },
+        {
           "title": "品飲分享：董酒(白董), 貴州遵義",
           "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15273",
           "date": ""
         },
         {
-          "title": "COEDO 伽羅 Kyara IPA",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15270",
+          "title": "一芯入酒 風味起舞 粱芯-舞",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15269",
+          "date": ""
+        },
+        {
+          "title": "創世者桶陳金高 No.3 品酒會",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15272",
           "date": ""
         }
       ]
