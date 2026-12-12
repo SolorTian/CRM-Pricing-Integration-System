@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T05:57:07.300401+00:00",
+  "updatedAt": "2026-12-12T01:36:28.987936+00:00",
   "sources": {
     "corporate": {
       "label": "台酒官網",
       "url": "https://www.ttl.com.tw/index.aspx",
-      "checkedAt": "2026-12-11T05:57:07.300401+00:00",
-      "updatedAt": "2026-12-11T05:57:07.300401+00:00",
+      "checkedAt": "2026-12-12T01:36:28.987936+00:00",
+      "updatedAt": "2026-12-12T01:36:28.987936+00:00",
       "status": "ok",
       "items": [
         {
@@ -73,8 +73,8 @@
     "shop": {
       "label": "台酒購物網",
       "url": "https://eshop.ttl.com.tw/news",
-      "checkedAt": "2026-12-11T05:57:07.300401+00:00",
-      "updatedAt": "2026-12-11T05:57:07.300401+00:00",
+      "checkedAt": "2026-12-12T01:36:28.987936+00:00",
+      "updatedAt": "2026-12-12T01:36:28.987936+00:00",
       "status": "ok",
       "items": [
         {
@@ -132,8 +132,8 @@
     "deals": {
       "label": "即期惜福",
       "url": "https://eshop.ttl.com.tw/即期惜福",
-      "checkedAt": "2026-12-11T05:57:07.300401+00:00",
-      "updatedAt": "2026-12-11T05:57:07.300401+00:00",
+      "checkedAt": "2026-12-12T01:36:28.987936+00:00",
+      "updatedAt": "2026-12-12T01:36:28.987936+00:00",
       "status": "ok",
       "items": [
         {
@@ -197,13 +197,23 @@
     "p9news": {
       "label": "P9 酒類新聞",
       "url": "https://www.p9.com.tw/News/NewsList.aspx",
-      "checkedAt": "2026-12-11T05:57:07.300401+00:00",
-      "updatedAt": "2026-12-11T05:57:07.300401+00:00",
+      "checkedAt": "2026-12-12T01:36:28.987936+00:00",
+      "updatedAt": "2026-12-12T01:36:28.987936+00:00",
       "status": "ok",
       "items": [
         {
           "title": "麥卡倫重磅推出全新系列 Macallan Chromatic Collection",
           "url": "https://www.p9.com.tw/News/%E9%BA%A5%E5%8D%A1%E5%80%AB%E9%87%8D%E7%A3%85%E6%8E%A8%E5%87%BA%E5%85%A8%E6%96%B0%E7%B3%BB%E5%88%97-Macallan-Chromatic-Collection-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16934.aspx",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Ruffino在台發表 La Solatìa 系列葡萄酒",
+          "url": "https://www.p9.com.tw/News/Ruffino%E5%9C%A8%E5%8F%B0%E7%99%BC%E8%A1%A8-La-Solat%C3%ACa-%E7%B3%BB%E5%88%97%E8%91%A1%E8%90%84%E9%85%92-%E8%91%A1%E8%90%84%E9%85%92-News16933.aspx",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "噶瑪蘭威士忌 推「有料」威士忌紅燒牛肉麵",
+          "url": "https://www.p9.com.tw/News/%E5%99%B6%E7%91%AA%E8%98%AD%E5%A8%81%E5%A3%AB%E5%BF%8C-%E6%8E%A8%E3%80%8C%E6%9C%89%E6%96%99%E3%80%8D%E5%A8%81%E5%A3%AB%E5%BF%8C%E7%B4%85%E7%87%92%E7%89%9B%E8%82%89%E9%BA%B5-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16932.aspx",
           "date": "2026-12-11"
         },
         {
@@ -290,34 +300,24 @@
           "title": "酩洋國際酒業攜手國際酒莊完成第 16 屆酒神慶典",
           "url": "https://www.p9.com.tw/News/%E9%85%A9%E6%B4%8B%E5%9C%8B%E9%9A%9B%E9%85%92%E6%A5%AD%E6%94%9C%E6%89%8B%E5%9C%8B%E9%9A%9B%E9%85%92%E8%8E%8A%E5%AE%8C%E6%88%90%E7%AC%AC-16-%E5%B1%86%E9%85%92%E7%A5%9E%E6%85%B6%E5%85%B8-%E8%91%A1%E8%90%84%E9%85%92-News16915.aspx",
           "date": "2026-12-04"
-        },
-        {
-          "title": "皇家禮炮2027新春禮盒  頂奢酩禮敬獻不凡品味",
-          "url": "https://www.p9.com.tw/News/%E7%9A%87%E5%AE%B6%E7%A6%AE%E7%82%AE2027%E6%96%B0%E6%98%A5%E7%A6%AE%E7%9B%92--%E9%A0%82%E5%A5%A2%E9%85%A9%E7%A6%AE%E6%95%AC%E7%8D%BB%E4%B8%8D%E5%87%A1%E5%93%81%E5%91%B3-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16914.aspx",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "THE LADDIE罐裝HIGHBALL 2.0限量開搶",
-          "url": "https://www.p9.com.tw/News/THE-LADDIE%E7%BD%90%E8%A3%9DHIGHBALL-2%EF%BC%8E0%E9%99%90%E9%87%8F%E9%96%8B%E6%90%B6-%E5%95%A4%E9%85%92%EF%BC%8E%E4%BD%8E%E9%85%92%E7%B2%BE%E9%A3%B2%E6%96%99-News16913.aspx",
-          "date": "2026-12-03"
         }
       ]
     },
     "p9topics": {
       "label": "P9 熱門話題",
       "url": "https://www.p9.com.tw/Index.aspx",
-      "checkedAt": "2026-12-11T05:57:07.300401+00:00",
-      "updatedAt": "2026-12-11T05:57:07.300401+00:00",
+      "checkedAt": "2026-12-12T01:36:28.987936+00:00",
+      "updatedAt": "2026-12-12T01:36:28.987936+00:00",
       "status": "ok",
       "items": [
         {
-          "title": "TTL穀蘊威士忌 115國慶紀念",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15266",
+          "title": "國慶紀念酒玉山大曲十年窖藏",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15265",
           "date": ""
         },
         {
-          "title": "COEDO 伽羅 Kyara IPA",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15270",
+          "title": "一芯入酒 風味起舞 粱芯-舞",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15269",
           "date": ""
         },
         {
@@ -326,13 +326,8 @@
           "date": ""
         },
         {
-          "title": "戰酒黑金龍「消暑的凍飲之旅」",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15271",
-          "date": ""
-        },
-        {
-          "title": "國慶紀念酒玉山大曲十年窖藏",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15265",
+          "title": "COEDO 伽羅 Kyara IPA",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15270",
           "date": ""
         },
         {
@@ -346,18 +341,23 @@
           "date": ""
         },
         {
+          "title": "創世者桶陳金高 No.3 品酒會",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15272",
+          "date": ""
+        },
+        {
           "title": "品飲分享：董酒(白董), 貴州遵義",
           "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15273",
           "date": ""
         },
         {
-          "title": "一芯入酒 風味起舞 粱芯-舞",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15269",
+          "title": "戰酒黑金龍「消暑的凍飲之旅」",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15271",
           "date": ""
         },
         {
-          "title": "創世者桶陳金高 No.3 品酒會",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15272",
+          "title": "TTL穀蘊威士忌 115國慶紀念",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15266",
           "date": ""
         }
       ]
