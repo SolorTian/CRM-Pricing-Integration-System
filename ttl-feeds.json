@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-13T08:41:29.081895+00:00",
+  "updatedAt": "2026-12-14T03:50:30.738358+00:00",
   "sources": {
     "corporate": {
       "label": "台酒官網",
       "url": "https://www.ttl.com.tw/index.aspx",
-      "checkedAt": "2026-12-13T08:41:29.081895+00:00",
-      "updatedAt": "2026-12-13T08:41:29.081895+00:00",
+      "checkedAt": "2026-12-14T03:50:30.738358+00:00",
+      "updatedAt": "2026-12-14T03:50:30.738358+00:00",
       "status": "ok",
       "items": [
         {
@@ -22,11 +22,6 @@
           "title": "台酒 年度春節活動｜12 月 14 日開始買",
           "url": "https://www.ttl.com.tw/02news/news_view.aspx?news_id=24462&sn=13",
           "date": "2026-12-03"
-        },
-        {
-          "title": "【台酒過年最蝦趴！】2027春節年菜預購/餅乾早鳥預購開跑！",
-          "url": "https://www.ttl.com.tw/02news/news_view.aspx?news_id=24430&sn=13",
-          "date": "2026-11-13"
         },
         {
           "title": "【1151202更正公告】南投酒廠威士忌城堡招商營運案",
@@ -67,21 +62,21 @@
           "title": "臺灣菸酒股份有限公司114年從業職員及從業評價職位人員甄試錄取名單",
           "url": "https://www.ttl.com.tw/02news/news_view.aspx?news_id=24001&sn=13",
           "date": "2026-02-09"
+        },
+        {
+          "title": "藥味酒料理食譜",
+          "url": "https://www.ttl.com.tw/02news/news_view.aspx?news_id=23131&sn=13",
+          "date": "2024-10-08"
         }
       ]
     },
     "shop": {
       "label": "台酒購物網",
       "url": "https://eshop.ttl.com.tw/news",
-      "checkedAt": "2026-12-13T08:41:29.081895+00:00",
-      "updatedAt": "2026-12-13T08:41:29.081895+00:00",
+      "checkedAt": "2026-12-14T03:50:30.738358+00:00",
+      "updatedAt": "2026-12-14T03:50:30.738358+00:00",
       "status": "ok",
       "items": [
-        {
-          "title": "【活動】2027年菜預購",
-          "url": "https://eshop.ttl.com.tw/%E6%B4%BB%E5%8B%952027%E5%B9%B4%E8%8F%9C%E9%A0%90%E8%B3%BC",
-          "date": "2026-11-12"
-        },
         {
           "title": "【活動】會員綁定 LINE 專屬優惠",
           "url": "https://eshop.ttl.com.tw/%E6%B4%BB%E5%8B%95%E6%9C%83%E5%93%A1%E7%B6%81%E5%AE%9A-line-%E5%B0%88%E5%B1%AC%E5%84%AA%E6%83%A0",
@@ -126,14 +121,19 @@
           "title": "【台酒健康Plus15】UC2功效全整理！掌握正確時機、劑量，還可以搭配這些保健食品",
           "url": "https://eshop.ttl.com.tw/health-classroom21",
           "date": "2025-12-24"
+        },
+        {
+          "title": "【台酒健康Plus14】UC2 是什麼？4大 UC2 功效一次搞懂，真的比葡萄糖胺更有效嗎？",
+          "url": "https://eshop.ttl.com.tw/health-classroom20",
+          "date": "2025-12-24"
         }
       ]
     },
     "deals": {
       "label": "即期惜福",
       "url": "https://eshop.ttl.com.tw/即期惜福",
-      "checkedAt": "2026-12-13T08:41:29.081895+00:00",
-      "updatedAt": "2026-12-13T08:41:29.081895+00:00",
+      "checkedAt": "2026-12-14T03:50:30.738358+00:00",
+      "updatedAt": "2026-12-14T03:50:30.738358+00:00",
       "status": "ok",
       "items": [
         {
@@ -197,8 +197,8 @@
     "p9news": {
       "label": "P9 酒類新聞",
       "url": "https://www.p9.com.tw/News/NewsList.aspx",
-      "checkedAt": "2026-12-13T08:41:29.081895+00:00",
-      "updatedAt": "2026-12-13T08:41:29.081895+00:00",
+      "checkedAt": "2026-12-14T03:50:30.738358+00:00",
+      "updatedAt": "2026-12-14T03:50:30.738358+00:00",
       "status": "ok",
       "items": [
         {
@@ -306,13 +306,18 @@
     "p9topics": {
       "label": "P9 熱門話題",
       "url": "https://www.p9.com.tw/Index.aspx",
-      "checkedAt": "2026-12-13T08:41:29.081895+00:00",
-      "updatedAt": "2026-12-13T08:41:29.081895+00:00",
+      "checkedAt": "2026-12-14T03:50:30.738358+00:00",
+      "updatedAt": "2026-12-14T03:50:30.738358+00:00",
       "status": "ok",
       "items": [
         {
-          "title": "—— M12 - 奢華雪莉甜點 ——",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15267",
+          "title": "TTL穀蘊威士忌 115國慶紀念",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15266",
+          "date": ""
+        },
+        {
+          "title": "創世者桶陳金高 No.3 品酒會",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15272",
           "date": ""
         },
         {
@@ -321,23 +326,18 @@
           "date": ""
         },
         {
-          "title": "戰酒黑金龍「消暑的凍飲之旅」",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15271",
+          "title": "COEDO 伽羅 Kyara IPA",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15270",
           "date": ""
         },
         {
-          "title": "TTL穀蘊威士忌 115國慶紀念",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15266",
+          "title": "粱芯金門高粱酒（禪）品飲心得",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15274",
           "date": ""
         },
         {
           "title": "品飲分享：董酒(白董), 貴州遵義",
           "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15273",
-          "date": ""
-        },
-        {
-          "title": "創世者桶陳金高 No.3 品酒會",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15272",
           "date": ""
         },
         {
@@ -351,13 +351,13 @@
           "date": ""
         },
         {
-          "title": "COEDO 伽羅 Kyara IPA",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15270",
+          "title": "戰酒黑金龍「消暑的凍飲之旅」",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15271",
           "date": ""
         },
         {
-          "title": "粱芯金門高粱酒（禪）品飲心得",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15274",
+          "title": "—— M12 - 奢華雪莉甜點 ——",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15267",
           "date": ""
         }
       ]
