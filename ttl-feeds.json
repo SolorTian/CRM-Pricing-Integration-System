@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-21T17:57:55.608488+00:00",
+  "updatedAt": "2026-12-22T02:12:11.451425+00:00",
   "sources": {
     "corporate": {
       "label": "台酒官網",
       "url": "https://www.ttl.com.tw/index.aspx",
-      "checkedAt": "2026-12-21T17:57:55.608488+00:00",
-      "updatedAt": "2026-12-21T17:57:55.608488+00:00",
+      "checkedAt": "2026-12-22T02:12:11.451425+00:00",
+      "updatedAt": "2026-12-22T02:12:11.451425+00:00",
       "status": "ok",
       "items": [
         {
@@ -73,8 +73,8 @@
     "shop": {
       "label": "台酒購物網",
       "url": "https://eshop.ttl.com.tw/news",
-      "checkedAt": "2026-12-21T17:57:55.608488+00:00",
-      "updatedAt": "2026-12-21T17:57:55.608488+00:00",
+      "checkedAt": "2026-12-22T02:12:11.451425+00:00",
+      "updatedAt": "2026-12-22T02:12:11.451425+00:00",
       "status": "ok",
       "items": [
         {
@@ -132,8 +132,8 @@
     "deals": {
       "label": "即期惜福",
       "url": "https://eshop.ttl.com.tw/即期惜福",
-      "checkedAt": "2026-12-21T17:57:55.608488+00:00",
-      "updatedAt": "2026-12-21T17:57:55.608488+00:00",
+      "checkedAt": "2026-12-22T02:12:11.451425+00:00",
+      "updatedAt": "2026-12-22T02:12:11.451425+00:00",
       "status": "ok",
       "items": [
         {
@@ -197,9 +197,9 @@
     "p9news": {
       "label": "P9 酒類新聞",
       "url": "https://www.p9.com.tw/News/NewsList.aspx",
-      "checkedAt": "2026-12-21T17:57:55.608488+00:00",
+      "checkedAt": "2026-12-22T02:12:11.451425+00:00",
       "updatedAt": "2026-12-21T17:57:55.608488+00:00",
-      "status": "ok",
+      "status": "error",
       "items": [
         {
           "title": "金賓震撼發表全新系列集結11、13與17年波本威士忌",
@@ -301,14 +301,15 @@
           "url": "https://www.p9.com.tw/News/%E8%87%BA%E8%99%8E%E4%BF%A1%E7%BE%A911%E9%80%B1%E5%B9%B4%E3%80%8CCall-out-2016%E3%80%8D%E9%87%8D%E8%BF%94%E5%8D%81%E5%B9%B4%E5%89%8D%E7%9A%84%E9%9D%92%E6%98%A5%E6%B4%BE%E5%B0%8D-%E5%95%A4%E9%85%92%EF%BC%8E%E4%BD%8E%E9%85%92%E7%B2%BE%E9%A3%B2%E6%96%99-News16937.aspx",
           "date": "2026-12-14"
         }
-      ]
+      ],
+      "error": "官網暫時無法更新，顯示上次成功資料。"
     },
     "p9topics": {
       "label": "P9 熱門話題",
       "url": "https://www.p9.com.tw/Index.aspx",
-      "checkedAt": "2026-12-21T17:57:55.608488+00:00",
+      "checkedAt": "2026-12-22T02:12:11.451425+00:00",
       "updatedAt": "2026-12-21T17:57:55.608488+00:00",
-      "status": "ok",
+      "status": "error",
       "items": [
         {
           "title": "—— M12 - 奢華雪莉甜點 ——",
@@ -360,7 +361,8 @@
           "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15268",
           "date": ""
         }
-      ]
+      ],
+      "error": "官網暫時無法更新，顯示上次成功資料。"
     }
   }
 }
