@@ -1,27 +1,17 @@
 {
-  "updatedAt": "2026-12-28T06:51:57.612562+00:00",
+  "updatedAt": "2026-12-28T19:11:21.469442+00:00",
   "sources": {
     "corporate": {
       "label": "台酒官網",
       "url": "https://www.ttl.com.tw/index.aspx",
-      "checkedAt": "2026-12-28T06:51:57.612562+00:00",
-      "updatedAt": "2026-12-28T06:51:57.612562+00:00",
+      "checkedAt": "2026-12-28T19:11:21.469442+00:00",
+      "updatedAt": "2026-12-28T19:11:21.469442+00:00",
       "status": "ok",
       "items": [
-        {
-          "title": "臺中市北屯區北屯段405-6、407-13地號2筆土地招標設定地上權案",
-          "url": "https://www.ttl.com.tw/02news/news_view.aspx?news_id=24460&sn=13",
-          "date": "2026-12-03"
-        },
         {
           "title": "台酒 年度春節活動｜12 月 14 日開始買",
           "url": "https://www.ttl.com.tw/02news/news_view.aspx?news_id=24462&sn=13",
           "date": "2026-12-03"
-        },
-        {
-          "title": "【1151202更正公告】南投酒廠威士忌城堡招商營運案",
-          "url": "https://www.ttl.com.tw/02news/news_view.aspx?news_id=24427&sn=13",
-          "date": "2026-11-12"
         },
         {
           "title": "臺灣菸酒股份有限公司115年從業職員及從業評價職位人員甄試簡章(1151020修訂)",
@@ -67,14 +57,24 @@
           "title": "臺灣菸酒股份有限公司113年度公職人員利益衝突迴避法 「依法令規定以公開公平方式辦理之補助」資訊公開事項",
           "url": "https://www.ttl.com.tw/02news/news_view.aspx?news_id=23128&sn=13",
           "date": "2024-10-07"
+        },
+        {
+          "title": "臉書刊登本公司徵才假訊息澄清聲明",
+          "url": "https://www.ttl.com.tw/02news/news_view.aspx?news_id=22277&sn=13",
+          "date": "2024-06-04"
+        },
+        {
+          "title": "紅麴商品品質保證聲明書",
+          "url": "https://www.ttl.com.tw/02news/news_view.aspx?news_id=22753&sn=13",
+          "date": "2024-03-26"
         }
       ]
     },
     "shop": {
       "label": "台酒購物網",
       "url": "https://eshop.ttl.com.tw/news",
-      "checkedAt": "2026-12-28T06:51:57.612562+00:00",
-      "updatedAt": "2026-12-28T06:51:57.612562+00:00",
+      "checkedAt": "2026-12-28T19:11:21.469442+00:00",
+      "updatedAt": "2026-12-28T19:11:21.469442+00:00",
       "status": "ok",
       "items": [
         {
@@ -132,8 +132,8 @@
     "deals": {
       "label": "即期惜福",
       "url": "https://eshop.ttl.com.tw/即期惜福",
-      "checkedAt": "2026-12-28T06:51:57.612562+00:00",
-      "updatedAt": "2026-12-28T06:51:57.612562+00:00",
+      "checkedAt": "2026-12-28T19:11:21.469442+00:00",
+      "updatedAt": "2026-12-28T19:11:21.469442+00:00",
       "status": "ok",
       "items": [
         {
@@ -184,16 +184,52 @@
           "price": "NT$351",
           "originalPrice": "NT$500",
           "expiry": "2027-02-28"
+        },
+        {
+          "title": "【即期68折】台酒花雕酸菜牛肉麵(4碗)(賞味期限：116年2月7日)",
+          "url": "https://eshop.ttl.com.tw/%E5%8D%B3%E6%9C%9F%E6%83%9C%E7%A6%8F_%E5%8F%B0%E9%85%92%E8%8A%B1%E9%9B%95%E9%85%B8%E8%8F%9C%E7%89%9B%E8%82%89%E9%BA%B54%E7%A2%97",
+          "price": "NT$160",
+          "originalPrice": "NT$236",
+          "expiry": ""
+        },
+        {
+          "title": "【惜福6折】【杯常幸福】琴酒南洋叻沙風味杯麵(單入)12杯/箱(賞味期限：116年2月7日)",
+          "url": "https://eshop.ttl.com.tw/%E6%96%B0%E5%93%81%E6%9D%AF%E5%B8%B8%E5%B9%B8%E7%A6%8F%E7%90%B4%E9%85%92%E5%8D%97%E6%B4%8B%E5%8F%BB%E6%B2%99%E9%A2%A8%E5%91%B3%E6%9D%AF%E9%BA%B5%E5%96%AE%E5%85%A512%E6%9D%AF%E7%AE%B1-%E8%A4%87%E8%A3%BD",
+          "price": "NT$250",
+          "originalPrice": "NT$420",
+          "expiry": ""
+        },
+        {
+          "title": "【惜福7折】【杯常幸福】琴酒南洋叻沙風味杯麵(4杯)(賞味期限：116年2月7日)",
+          "url": "https://eshop.ttl.com.tw/%E6%83%9C%E7%A6%8F7%E6%8A%98%E6%9D%AF%E5%B8%B8%E5%B9%B8%E7%A6%8F%E7%90%B4%E9%85%92%E5%8D%97%E6%B4%8B%E5%8F%BB%E6%B2%99%E9%A2%A8%E5%91%B3%E6%9D%AF%E9%BA%B54%E6%9D%AF%E8%B3%9E%E5%91%B3%E6%9C%9F%E9%99%90116%E5%B9%B42%E6%9C%887%E6%97%A5",
+          "price": "NT$100",
+          "originalPrice": "NT$140",
+          "expiry": ""
         }
       ]
     },
     "p9news": {
       "label": "P9 酒類新聞",
       "url": "https://www.p9.com.tw/News/NewsList.aspx",
-      "checkedAt": "2026-12-28T06:51:57.612562+00:00",
-      "updatedAt": "2026-12-28T06:51:57.612562+00:00",
+      "checkedAt": "2026-12-28T19:11:21.469442+00:00",
+      "updatedAt": "2026-12-28T19:11:21.469442+00:00",
       "status": "ok",
       "items": [
+        {
+          "title": "全新格蘭利威《13 年雪莉狂想曲》 台味新春 羊年首選",
+          "url": "https://www.p9.com.tw/News/%E5%85%A8%E6%96%B0%E6%A0%BC%E8%98%AD%E5%88%A9%E5%A8%81%E3%80%8A13-%E5%B9%B4%E9%9B%AA%E8%8E%89%E7%8B%82%E6%83%B3%E6%9B%B2%E3%80%8B-%E5%8F%B0%E5%91%B3%E6%96%B0%E6%98%A5-%E7%BE%8A%E5%B9%B4%E9%A6%96%E9%81%B8-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16973.aspx",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "紅白雙葡萄交織的新春微醺！微醉〈紅白氣泡〉開賣",
+          "url": "https://www.p9.com.tw/News/%E7%B4%85%E7%99%BD%E9%9B%99%E8%91%A1%E8%90%84%E4%BA%A4%E7%B9%94%E7%9A%84%E6%96%B0%E6%98%A5%E5%BE%AE%E9%86%BA%EF%BC%81%E5%BE%AE%E9%86%89%E3%80%88%E7%B4%85%E7%99%BD%E6%B0%A3%E6%B3%A1%E3%80%89%E9%96%8B%E8%B3%A3-%E5%95%A4%E9%85%92%EF%BC%8E%E4%BD%8E%E9%85%92%E7%B2%BE%E9%A3%B2%E6%96%99-News16972.aspx",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "英國酒吧耶誕前夕烈酒買氣雪崩 12 月烈酒銷售年減逾 21%",
+          "url": "https://www.p9.com.tw/News/%E8%8B%B1%E5%9C%8B%E9%85%92%E5%90%A7%E8%80%B6%E8%AA%95%E5%89%8D%E5%A4%95%E7%83%88%E9%85%92%E8%B2%B7%E6%B0%A3%E9%9B%AA%E5%B4%A9-12-%E6%9C%88%E7%83%88%E9%85%92%E9%8A%B7%E5%94%AE%E5%B9%B4%E6%B8%9B%E9%80%BE-21%EF%BC%85---News16971.aspx",
+          "date": "2026-12-28"
+        },
         {
           "title": "百富門新春典藏禮盒 雙品牌經典佳釀齊賀豐年",
           "url": "https://www.p9.com.tw/News/%E7%99%BE%E5%AF%8C%E9%96%80%E6%96%B0%E6%98%A5%E5%85%B8%E8%97%8F%E7%A6%AE%E7%9B%92-%E9%9B%99%E5%93%81%E7%89%8C%E7%B6%93%E5%85%B8%E4%BD%B3%E9%87%80%E9%BD%8A%E8%B3%80%E8%B1%90%E5%B9%B4-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16970.aspx",
@@ -278,34 +314,24 @@
           "title": "Mui 發表牛奶利口酒系列三款新作 常溫保存免冰鎮",
           "url": "https://www.p9.com.tw/News/Mui-%E7%99%BC%E8%A1%A8%E7%89%9B%E5%A5%B6%E5%88%A9%E5%8F%A3%E9%85%92%E7%B3%BB%E5%88%97%E4%B8%89%E6%AC%BE%E6%96%B0%E4%BD%9C-%E5%B8%B8%E6%BA%AB%E4%BF%9D%E5%AD%98%E5%85%8D%E5%86%B0%E9%8E%AE-%E5%95%A4%E9%85%92%EF%BC%8E%E4%BD%8E%E9%85%92%E7%B2%BE%E9%A3%B2%E6%96%99-News16954.aspx",
           "date": "2026-12-21"
-        },
-        {
-          "title": "100% 麝香貝利 A 葡萄 攜手岩之原葡萄園 50 週年紀念紅酒",
-          "url": "https://www.p9.com.tw/News/100%EF%BC%85-%E9%BA%9D%E9%A6%99%E8%B2%9D%E5%88%A9-A-%E8%91%A1%E8%90%84-%E6%94%9C%E6%89%8B%E5%B2%A9%E4%B9%8B%E5%8E%9F%E8%91%A1%E8%90%84%E5%9C%92-50-%E9%80%B1%E5%B9%B4%E7%B4%80%E5%BF%B5%E7%B4%85%E9%85%92-%E8%91%A1%E8%90%84%E9%85%92-News16953.aspx",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "兵庫縣養父蒸餾所發表「養父單一麥芽威士忌」",
-          "url": "https://www.p9.com.tw/News/%E5%85%B5%E5%BA%AB%E7%B8%A3%E9%A4%8A%E7%88%B6%E8%92%B8%E9%A4%BE%E6%89%80%E7%99%BC%E8%A1%A8%E3%80%8C%E9%A4%8A%E7%88%B6%E5%96%AE%E4%B8%80%E9%BA%A5%E8%8A%BD%E5%A8%81%E5%A3%AB%E5%BF%8C%E3%80%8D-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16952.aspx",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "全球首創「屋久杉桶」！小牧蒸餾所發表威士忌雙作",
-          "url": "https://www.p9.com.tw/News/%E5%85%A8%E7%90%83%E9%A6%96%E5%89%B5%E3%80%8C%E5%B1%8B%E4%B9%85%E6%9D%89%E6%A1%B6%E3%80%8D%EF%BC%81%E5%B0%8F%E7%89%A7%E8%92%B8%E9%A4%BE%E6%89%80%E7%99%BC%E8%A1%A8%E5%A8%81%E5%A3%AB%E5%BF%8C%E9%9B%99%E4%BD%9C-%E5%A8%81%E5%A3%AB%E5%BF%8C-News16951.aspx",
-          "date": "2026-12-18"
         }
       ]
     },
     "p9topics": {
       "label": "P9 熱門話題",
       "url": "https://www.p9.com.tw/Index.aspx",
-      "checkedAt": "2026-12-28T06:51:57.612562+00:00",
-      "updatedAt": "2026-12-28T06:51:57.612562+00:00",
+      "checkedAt": "2026-12-28T19:11:21.469442+00:00",
+      "updatedAt": "2026-12-28T19:11:21.469442+00:00",
       "status": "ok",
       "items": [
         {
-          "title": "一芯入酒 風味起舞 粱芯-舞",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15269",
+          "title": "國慶紀念酒玉山大曲十年窖藏",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15265",
+          "date": ""
+        },
+        {
+          "title": "【粱芯 · 舞】品飲心得分享",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15268",
           "date": ""
         },
         {
@@ -314,8 +340,18 @@
           "date": ""
         },
         {
-          "title": "品飲分享：董酒(白董), 貴州遵義",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15273",
+          "title": "創世者桶陳金高 No.3 品酒會",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15272",
+          "date": ""
+        },
+        {
+          "title": "一芯入酒 風味起舞 粱芯-舞",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15269",
+          "date": ""
+        },
+        {
+          "title": "—— M12 - 奢華雪莉甜點 ——",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15267",
           "date": ""
         },
         {
@@ -324,13 +360,8 @@
           "date": ""
         },
         {
-          "title": "國慶紀念酒玉山大曲十年窖藏",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15265",
-          "date": ""
-        },
-        {
-          "title": "—— M12 - 奢華雪莉甜點 ——",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15267",
+          "title": "品飲分享：董酒(白董), 貴州遵義",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15273",
           "date": ""
         },
         {
@@ -341,16 +372,6 @@
         {
           "title": "粱芯金門高粱酒（禪）品飲心得",
           "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15274",
-          "date": ""
-        },
-        {
-          "title": "創世者桶陳金高 No.3 品酒會",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15272",
-          "date": ""
-        },
-        {
-          "title": "【粱芯 · 舞】品飲心得分享",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15268",
           "date": ""
         }
       ]
