@@ -1,13 +1,18 @@
 {
-  "updatedAt": "2026-12-28T19:11:21.469442+00:00",
+  "updatedAt": "2026-12-29T03:01:40.400779+00:00",
   "sources": {
     "corporate": {
       "label": "台酒官網",
       "url": "https://www.ttl.com.tw/index.aspx",
-      "checkedAt": "2026-12-28T19:11:21.469442+00:00",
-      "updatedAt": "2026-12-28T19:11:21.469442+00:00",
+      "checkedAt": "2026-12-29T03:01:40.400779+00:00",
+      "updatedAt": "2026-12-29T03:01:40.400779+00:00",
       "status": "ok",
       "items": [
+        {
+          "title": "臺中市北屯區北屯段405-6、407-13地號2筆土地招標設定地上權案 (第2次公告)",
+          "url": "https://www.ttl.com.tw/02news/news_view.aspx?news_id=24483&sn=13",
+          "date": "2026-12-29"
+        },
         {
           "title": "台酒 年度春節活動｜12 月 14 日開始買",
           "url": "https://www.ttl.com.tw/02news/news_view.aspx?news_id=24462&sn=13",
@@ -62,19 +67,14 @@
           "title": "臉書刊登本公司徵才假訊息澄清聲明",
           "url": "https://www.ttl.com.tw/02news/news_view.aspx?news_id=22277&sn=13",
           "date": "2024-06-04"
-        },
-        {
-          "title": "紅麴商品品質保證聲明書",
-          "url": "https://www.ttl.com.tw/02news/news_view.aspx?news_id=22753&sn=13",
-          "date": "2024-03-26"
         }
       ]
     },
     "shop": {
       "label": "台酒購物網",
       "url": "https://eshop.ttl.com.tw/news",
-      "checkedAt": "2026-12-28T19:11:21.469442+00:00",
-      "updatedAt": "2026-12-28T19:11:21.469442+00:00",
+      "checkedAt": "2026-12-29T03:01:40.400779+00:00",
+      "updatedAt": "2026-12-29T03:01:40.400779+00:00",
       "status": "ok",
       "items": [
         {
@@ -132,17 +132,10 @@
     "deals": {
       "label": "即期惜福",
       "url": "https://eshop.ttl.com.tw/即期惜福",
-      "checkedAt": "2026-12-28T19:11:21.469442+00:00",
-      "updatedAt": "2026-12-28T19:11:21.469442+00:00",
+      "checkedAt": "2026-12-29T03:01:40.400779+00:00",
+      "updatedAt": "2026-12-29T03:01:40.400779+00:00",
       "status": "ok",
       "items": [
-        {
-          "title": "【即期】台酒伯爵紅茶口味奶酥餅乾禮盒(200g/盒，附提袋)_有效期限至2027/01/06",
-          "url": "https://eshop.ttl.com.tw/%E5%8D%B3%E6%9C%9F%E5%8F%B0%E9%85%92%E4%BC%AF%E7%88%B5%E7%B4%85%E8%8C%B6%E5%8F%A3%E5%91%B3%E5%A5%B6%E9%85%A5%E9%A4%85%E4%B9%BE%E7%A6%AE%E7%9B%92200g%E7%9B%92%E9%99%84%E6%8F%90%E8%A2%8B_%E6%9C%89%E6%95%88%E6%9C%9F%E9%99%90%E8%87%B320270106",
-          "price": "NT$237",
-          "originalPrice": "NT$320",
-          "expiry": "2027-01-06"
-        },
         {
           "title": "【即期】台酒啤酒酵母椰糖全麥餅禮盒_有效期限至2027/1/16",
           "url": "https://eshop.ttl.com.tw/%E6%83%9C%E7%A6%8F%E5%8F%B0%E9%85%92%E5%95%A4%E9%85%92%E9%85%B5%E6%AF%8D%E6%A4%B0%E7%B3%96%E5%85%A8%E9%BA%A5%E9%A4%85%E7%A6%AE%E7%9B%92-%E6%95%88%E6%9C%9F202626",
@@ -211,8 +204,8 @@
     "p9news": {
       "label": "P9 酒類新聞",
       "url": "https://www.p9.com.tw/News/NewsList.aspx",
-      "checkedAt": "2026-12-28T19:11:21.469442+00:00",
-      "updatedAt": "2026-12-28T19:11:21.469442+00:00",
+      "checkedAt": "2026-12-29T03:01:40.400779+00:00",
+      "updatedAt": "2026-12-29T03:01:40.400779+00:00",
       "status": "ok",
       "items": [
         {
@@ -320,13 +313,13 @@
     "p9topics": {
       "label": "P9 熱門話題",
       "url": "https://www.p9.com.tw/Index.aspx",
-      "checkedAt": "2026-12-28T19:11:21.469442+00:00",
-      "updatedAt": "2026-12-28T19:11:21.469442+00:00",
+      "checkedAt": "2026-12-29T03:01:40.400779+00:00",
+      "updatedAt": "2026-12-29T03:01:40.400779+00:00",
       "status": "ok",
       "items": [
         {
-          "title": "國慶紀念酒玉山大曲十年窖藏",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15265",
+          "title": "COEDO 伽羅 Kyara IPA",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15270",
           "date": ""
         },
         {
@@ -335,28 +328,8 @@
           "date": ""
         },
         {
-          "title": "COEDO 伽羅 Kyara IPA",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15270",
-          "date": ""
-        },
-        {
-          "title": "創世者桶陳金高 No.3 品酒會",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15272",
-          "date": ""
-        },
-        {
           "title": "一芯入酒 風味起舞 粱芯-舞",
           "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15269",
-          "date": ""
-        },
-        {
-          "title": "—— M12 - 奢華雪莉甜點 ——",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15267",
-          "date": ""
-        },
-        {
-          "title": "TTL穀蘊威士忌 115國慶紀念",
-          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15266",
           "date": ""
         },
         {
@@ -365,8 +338,28 @@
           "date": ""
         },
         {
+          "title": "國慶紀念酒玉山大曲十年窖藏",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15265",
+          "date": ""
+        },
+        {
+          "title": "創世者桶陳金高 No.3 品酒會",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15272",
+          "date": ""
+        },
+        {
+          "title": "—— M12 - 奢華雪莉甜點 ——",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15267",
+          "date": ""
+        },
+        {
           "title": "戰酒黑金龍「消暑的凍飲之旅」",
           "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15271",
+          "date": ""
+        },
+        {
+          "title": "TTL穀蘊威士忌 115國慶紀念",
+          "url": "https://www.p9.com.tw/AdRedirect.aspx?Id=15266",
           "date": ""
         },
         {
